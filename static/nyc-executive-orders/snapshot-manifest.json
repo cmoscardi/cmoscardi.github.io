@@ -1,0 +1,8 @@
+{
+  "runs": ["impellitteri-sharkey-8bit"],
+  "published": "2026-08-07T13:17:51Z",
+  "source_commit": "780cf6a",
+  "image_width": 1200,
+  "image_quality": 70,
+  "generated_by": "experiments/dots-ocr-mlx/viewer/push-to-github.sh"
+}
