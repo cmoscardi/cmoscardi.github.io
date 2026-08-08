@@ -25,7 +25,7 @@ Beyond the thing itself (reproducing a non-trivial model), I'm curious how well 
 
 In seriousness, one of my least favorite parts of learning math from a textbook is that I'll just get stuck on some logical leap that makes no sense to me, but evidently wasn't worth another sentence or two to explicate. I'm hoping that I can actually go back-and-forth to get more meaningful clarification about that logical leap that I don't understand, basically for free (or I guess however many trees each of my prompts burns down).
 
-In addition to that, which I could get from the combination of an existing textbook and a chatGPT browser window, being able to _specifically tailor_ the curriculum to my needs seems cool and useful.
+In addition to that sort of gap-closing, which I could get from the combination of an existing textbook and a chatGPT browser window, being able to _specifically tailor_ the curriculum to my needs seems cool and useful.
 
 ### What I've noticed so far
 - So far, what I hoped for has been true. What's felt really nice about this style of learning is that I can specifically go back and ask, "can you flesh out XYZ part of the curriculum, I don't understand this part". With a couple back-and-forth prompts I can reliably fill the gap.
