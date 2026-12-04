@@ -55,7 +55,7 @@ Here's what we have done:
   - This tool also includes initial analyses of city agencies, their names, and their relationships (more below)
 
 ### Consistent, quality text
-- We used a high-quality, locally-running vision-language model (VLM) to provide digitally-native text for each PDF. This can be found in the repo itself, or you can use the explorer to search and view the transcribed text.
+- We used a high-quality, locally-running vision-language model (VLM) to provide digitally-native text for most PDFs (a few remain to be run). This can be found in the repo itself, or you can use the explorer to search and view the transcribed text.
 - For fun we also extracted the city seals, mayoral signatures, and other various and sundry images in the pre-1974 EOs, which often had various attachments with funny graphics and other images. [https://betanyc.github.io/nyc-eo-explorer/#view=pictures](https://betanyc.github.io/nyc-eo-explorer/#view=pictures){:target="_blank"}
 
 ### Bonus content
