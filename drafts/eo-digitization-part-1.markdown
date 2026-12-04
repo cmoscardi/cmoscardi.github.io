@@ -73,7 +73,7 @@ To start, we wanted to put the resources we've created out there. We are going t
 2. The analyses we've done on agencies, their lineages, and their many names
 3. The history of computing technology in NYC government
 
-A fun preview of what's to come: Mayor John Lindsay, positively smoldering at the camera. This is from an executive memo he sent to his entire cabinet.
+A fun preview of what's to come: Mayor John Lindsay, positively smoldering at the camera. This is from an executive memo he sent to his entire cabinet. About computers.
 ![john lindsay hunk](/static/images/lindsay_hunk.png)
 
 Stay tuned for more.
